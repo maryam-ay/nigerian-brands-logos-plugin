@@ -2,6 +2,38 @@
 
 A public Figma plugin that lets any designer search and insert Nigerian brand logos directly onto their canvas. SVG logos render crisply at any size.
 
+[![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
+[![Logos](https://img.shields.io/badge/logos-932-blue.svg)](public/logos.json)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+## Why this exists
+
+Designers working on Nigerian products (fintech, banking, telecom, retail, media) constantly need accurate brand logos for mockups, case studies, pitch decks and payment or partner screens. Today that means hunting through Google Images, screenshotting low-resolution PNGs, or redrawing marks by hand. Global logo libraries rarely include Nigerian brands at all.
+
+This project is a free, community-maintained library of **932 Nigerian brand logos** (594 clean SVGs, the rest raster), searchable and insertable from inside Figma in one click. There is no server and no account: the plugin reads a static manifest from this repository, so the repo *is* the database and every improvement is a normal pull request.
+
+## What's in the library
+
+- **932 logos** across Banking, Fintech/Tech, Telecom, Energy, FMCG, Media, Transport, Insurance, Retail and more
+- Vector SVG wherever possible; PNG fallback with quality flagged in the manifest
+- Search and category filtering inside the plugin
+- In-plugin **Suggest / Request** flow that files a GitHub issue, so users who don't code can still contribute
+- Admin tooling for maintainers to add, replace and delete logos and sync to GitHub
+
+## Help wanted
+
+About 770 logos are still categorised as `Other` and about a third are raster-only. The most useful contributions are:
+
+1. Replacing a raster logo with a clean SVG
+2. Correcting a category or brand name in `public/logos.json`
+3. Adding missing Nigerian brands (see issues labelled `logo-request`)
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
+
+## Licensing and trademarks
+
+Source code is MIT licensed. **The logos are trademarks of their respective owners** and are not covered by the MIT license; see [NOTICE.md](NOTICE.md). If you are a rights holder and want a logo changed or removed, open an issue and it will be handled promptly.
+
 ---
 
 ## Architecture
